@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio</title>
+    <link rel="stylesheet" href="port.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.16/jquery.mask.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#home">HOME</a>
+            <a href="#sobre">SOBRE MIM</a>
+            <a href="#contato">CONTATO</a>
+        </nav>
+    </header>
+    <section id="home">
+        <h1>Desenvolvedor front-end</h1>
+        <p>Transformando ideias em interfaces que encantam.</p>
+        <img src="icon.jpeg" class="icon" alt="Foto do desenvolvedor">
+        <h2>PROJETOS</h2>
+        <div class="projetos">
+            <div class="p1">
+                <img src="loja.png" alt="">
+                <p>CATÁLOGO NOCODE</p>
+                <a href="https://burguerbox.meloja.com.br/" target="_blank">Ver projeto</a>
+        </div>
+        <div class="p1">
+                <img src="landing.png" alt="">
+                <p>LANDINGPAGE</p>
+                <a href="https://joao-vittor-03.github.io/landing/" target="_blank">Ver projeto</a>
+        </div>
+        <div class="p1">
+                <img src="Lealphone.png" alt="">
+                <p>PÁGINA DE PRODUTO</p>
+                <a href="https://joao-vittor-03.github.io/phone/" target="_blank">Ver projeto</a>
+        </div>
+        <div class="p1">
+                <img src="lgpd.png" alt="">
+                <p>PÁGINA DE CONTEÚDO LGPD</p>
+                <a href="https://joao-vittor-03.github.io/lgpd-jv/" target="_blank">Ver projeto</a>
+        </div>
+        <div class="p1">
+                <img src="7 maravilhas.png" alt="">
+                <p>PÁGINA EDUCACIONAL</p>
+                <a href="https://joao-vittor-03.github.io/maravilhas/" target="_blank">Ver projeto</a>
+        </div>
+        <div class="p1">
+                <img src="clube.png" alt="">
+                <p>MAPAS CLICÁVEIS</p>
+                <a href="https://joao-vittor-03.github.io/Joao-vittor-silva/" target="_blank">Ver projeto</a>
+        </div>
+        <div class="p1">
+                <img src="formulario.png" alt="">
+                <p>FORMULÁRIO</p>
+                <a href="https://joao-vittor-03.github.io/jvform-/" target="_blank">Ver projeto</a>
+        </div>
+        <div class="p1">
+                <img src="responsivo.png" alt="">
+                <p>RESPONSIVO</p>
+                <a href="https://joao-vittor-03.github.io/responsivo-jv/" target="_blank">Ver projeto</a>
+        </div>
+        </div>
+    </section>
+    <section id="sobre">
+        <img src="icon.jpeg" class="icon" alt="Foto do desenvolvedor">
+        <h2>BIOGRAFIA</h2>
+        <p>
+           Minha missão como desenvolvedor é dar vida e forma a projetos, transformando requisitos em soluções digitais elegantes. Tenho um olhar apurado para o design intuitivo e priorizo a qualidade do código para garantir interfaces rápidas e acessíveis. Meu foco é sempre o usuário, buscando a excelência na funcionalidade e na simplicidade.
+        </p>
+        <h2>HABILIDADES</h2>
+        <p>
+            HTML, CSS, JavaScript, GitHub, Canva, VSCode, responsividade, boas práticas, organização.
+        </p>
+        <h2>OBJETIVOS PROFISSIONAIS</h2>
+        <p>
+           Busco atuar como desenvolvedor front-end, focado em entregar interfaces de alto desempenho, assegurando que cada projeto combine eficiência técnica com a melhor usabilidade para o usuário final.
+        </p>
+    </section>
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <form>
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome">         
+            <label for="email">Email:</label>
+            <input type="email" id="email" placeholder="Digite seu email">           
+            <label>WhatsApp:</label>
+            <label for="cel">*Celular
+             <input class="cel" type="text" required name="cel" id="cel" size="12" maxlength="15" placeholder="(00)00000-0000">
+            </label>       
+            <label for="assunto">Assunto:</label>
+            <input type="text" id="assunto" placeholder="Digite o assunto">       
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" rows="5" placeholder="Digite sua mensagem"></textarea>          
+            <button type="submit">Enviar Mensagem</button>
+        </form>
+    </section>
+    <footer>
+        <p>© 2025 João Vittor - Desenvolvedor Web</p>
+        <p>
+            <a href="https://github.com/Joao-vittor-03" target="_blank">GitHub</a> |
+            <a href="LINK_DO_LINKEDIN" target="_blank">LinkedIn</a> |
+            <a href="mailto:joaovittorsilva0303@gmail.com">E-mail</a> |
+            <a href="https://www.instagram.com/vittor_03.03?igsh=MTBua2RhZnB2ZTR4OQ%3D%3D&utm_source=qr" target="_blank">Insta</a>
+        </p>
+        <p>Arquitetado com HTML, CSS e JavaScript — refletindo um ciclo de crescimento contínuo e aplicação de melhores práticas de desenvolvimento.</p>
+    </footer>
+    <script>
+        $('#cel').mask('(00) 00000-0000');
+    </script>
+</body>
+</html>
